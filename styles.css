@@ -5,6 +5,11 @@
 .watch-video--bottom-controls-container,
 .ltr-hpbgml,
 .controls__content,
+.main-controls,
+.progress-controls-row,
+.button-controls-row,
+.player-controls-row bottom-controls,
+.Controls-Container,
 .btm-media-overlays-container {
   display: none !important;
 }

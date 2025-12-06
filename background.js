@@ -9,6 +9,7 @@ const urlArray = [
   "https://www.youtube.com",
   "https://www.netflix.com",
   "https://www.disneyplus.com",
+"https://www.hulu.jp",
 ];
 
 // When the user clicks on the extension action
